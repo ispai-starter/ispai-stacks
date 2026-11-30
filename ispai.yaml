@@ -524,7 +524,7 @@ services:
     - WAHA_HTTP_LOG_LEVEL=info
     - WAHA_PRINT_QR=False
     - WAHA_APPS_ENABLED=true
-    - WAHA_APPS_ON=calls,chatwoot
+    - WAHA_APPS_ON=calls,chatwoot,brazilian-phone-numbers
     - WAHA_WORKER_ID=waha
     - WAHA_CHATWOOT_COMMAND_PREFIX=wa/
     - WAHA_CHATWOOT_MESSAGE_CALENDAR_THRESHOLD_SECONDS=600
